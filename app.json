@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "flowState",
-    "slug": "flowState",
+    "slug": "flowname",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -34,6 +34,13 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "fdb4fe89-8409-40dd-9810-b78f3d7ec8c7"
+      }
+    },
+    "owner": "gabriel_garcia190"
   }
 }
